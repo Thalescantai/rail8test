@@ -1,0 +1,16 @@
+<p style="color: green"><%= notice %></p>
+
+<% content_for :title, "Nucges" %>
+
+<h1>Nucges</h1>
+
+<div id="nucges">
+  <% @nucges.each do |nucge| %>
+    <%= render nucge %>
+    <p>
+      <%= link_to "Show this nucge", nucge %>
+    </p>
+  <% end %>
+</div>
+
+<%= link_to "New nucge", new_nucge_path %>

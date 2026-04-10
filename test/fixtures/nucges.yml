@@ -1,0 +1,25 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  projeto: MyString
+  setor: MyString
+  atividade: MyString
+  status: MyString
+  data_inicio: 2026-04-10
+  data_prazo: 2026-04-10
+  objetivo: MyString
+  observacao: MyString
+  colaboradores: MyString
+  quantidade_colaboradores: 1
+
+two:
+  projeto: MyString
+  setor: MyString
+  atividade: MyString
+  status: MyString
+  data_inicio: 2026-04-10
+  data_prazo: 2026-04-10
+  objetivo: MyString
+  observacao: MyString
+  colaboradores: MyString
+  quantidade_colaboradores: 1

@@ -1,0 +1,67 @@
+<%= form_with(model: nucge) do |form| %>
+  <% if nucge.errors.any? %>
+    <div style="color: red">
+      <h2><%= pluralize(nucge.errors.count, "error") %> prohibited this nucge from being saved:</h2>
+
+      <ul>
+        <% nucge.errors.each do |error| %>
+          <li><%= error.full_message %></li>
+        <% end %>
+      </ul>
+    </div>
+  <% end %>
+
+  <div>
+    <%= form.label :projeto, style: "display: block" %>
+    <%= form.text_field :projeto %>
+  </div>
+
+  <div>
+    <%= form.label :setor, style: "display: block" %>
+    <%= form.text_field :setor %>
+  </div>
+
+  <div>
+    <%= form.label :atividade, style: "display: block" %>
+    <%= form.text_field :atividade %>
+  </div>
+
+  <div>
+    <%= form.label :status, style: "display: block" %>
+    <%= form.text_field :status %>
+  </div>
+
+  <div>
+    <%= form.label :data_inicio, style: "display: block" %>
+    <%= form.date_field :data_inicio %>
+  </div>
+
+  <div>
+    <%= form.label :data_prazo, style: "display: block" %>
+    <%= form.date_field :data_prazo %>
+  </div>
+
+  <div>
+    <%= form.label :objetivo, style: "display: block" %>
+    <%= form.text_field :objetivo %>
+  </div>
+
+  <div>
+    <%= form.label :observacao, style: "display: block" %>
+    <%= form.text_field :observacao %>
+  </div>
+
+  <div>
+    <%= form.label :colaboradores, style: "display: block" %>
+    <%= form.text_field :colaboradores %>
+  </div>
+
+  <div>
+    <%= form.label :quantidade_colaboradores, style: "display: block" %>
+    <%= form.number_field :quantidade_colaboradores %>
+  </div>
+
+  <div>
+    <%= form.submit %>
+  </div>
+<% end %>

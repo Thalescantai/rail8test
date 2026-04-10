@@ -1,0 +1,12 @@
+<% content_for :title, "Editing nucge" %>
+
+<h1>Editing nucge</h1>
+
+<%= render "form", nucge: @nucge %>
+
+<br>
+
+<div>
+  <%= link_to "Show this nucge", @nucge %> |
+  <%= link_to "Back to nucges", nucges_path %>
+</div>

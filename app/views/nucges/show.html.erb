@@ -1,0 +1,10 @@
+<p style="color: green"><%= notice %></p>
+
+<%= render @nucge %>
+
+<div>
+  <%= link_to "Edit this nucge", edit_nucge_path(@nucge) %> |
+  <%= link_to "Back to nucges", nucges_path %>
+
+  <%= button_to "Destroy this nucge", @nucge, method: :delete %>
+</div>
